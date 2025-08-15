@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terima Kasih Kak Lou & Kak Akmal - Pasukan Berang-Berang</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Fredoka', sans-serif;
+        }
+        
+        .page {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .page.active {
+            display: block;
+            opacity: 1;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-bg-2 {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .gradient-bg-3 {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .gradient-bg-4 {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+        
+        .gradient-bg-5 {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+        
+        .gradient-bg-6 {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+        
+        .gradient-bg-7 {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+        
+        .gradient-bg-8 {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+        }
+        
+        .bounce-in {
+            animation: bounceIn 1s ease-out;
+        }
+        
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        .float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .photo-placeholder {
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57);
+            background-size: 400% 400%;
+            animation: gradientShift 3s ease infinite;
+        }
+        
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <div class="fixed top-4 left-1/2 transform -translate-x-1/2 z-50 bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-lg">
+        <div class="flex items-center space-x-4">
+            <button onclick="prevPage()" id="prevBtn" class="bg-pink-500 hover:bg-pink-600 text-white px-4 py-2 rounded-full font-medium transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed">
+                ← Sebelumnya
+            </button>
+            <span id="pageIndicator" class="text-gray-700 font-medium">1 / 8</span>
+            <button onclick="nextPage()" id="nextBtn" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-full font-medium transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed">
+                Selanjutnya →
+            </button>
+        </div>
+    </div>
+
+    <!-- Page 1: Pembukaan -->
+    <div id="page1" class="page active gradient-bg min-h-screen flex items-center justify-center p-8">
+        <div class="text-center text-white max-w-4xl mx-auto">
+            <div class="bounce-in">
+                <h1 class="text-6xl md:text-8xl font-bold mb-6 drop-shadow-lg">
+                    🎉 Terima Kasih! 🎉
+                </h1>
+                <h2 class="text-3xl md:text-4xl font-semibold mb-8 drop-shadow-md">
+                    Untuk Kak Lou & Kak Akmal
+                </h2>
+                <p class="text-xl md:text-2xl mb-12 drop-shadow-md">
+                    Hi kak Akmal dan Kak Lou, Selamatt ya udah penutupan pionir, sebenarnya sedihh si kamii, cuma kan seperti pepatah "People come and go" dan kami membuat ini buat kalian yang udah jadi Cofas terbaik selama pionir ini, jangan lupakan kami ya kak, dan jangan lupa di liat website dari kami<br>
+                    <span class="font-bold text-yellow-300">- Pasukan Berang-Berang</span><br>
+                    Kelompok Poerbatjaraka 13
+                </p>
+            </div>
+            
+            <!-- Foto Placeholder -->
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:space-x-8 mb-12">
+                <div class="float">
+                    <img src="https://iili.io/FDXErOP.md.jpg" alt="Kak Lou" class="w-48 h-48 rounded-full object-cover shadow-2xl border-4 border-white">
+                    <p class="text-2xl font-bold mt-4 drop-shadow-md">Kak Lou</p>
+                </div>
+                <div class="float" style="animation-delay: 0.5s;">
+                    <img src="https://iili.io/FDXEv0x.md.jpg" alt="Kak Akmal" class="w-48 h-48 rounded-full object-cover shadow-2xl border-4 border-white">
+                    <p class="text-2xl font-bold mt-4 drop-shadow-md">Kak Akmal</p>
+                </div>
+            </div>
+            
+            <div class="text-lg md:text-xl drop-shadow-md">
+                <p class="mb-4">🦫 Co-Fasilitator Terbaik 🦫</p>
+                <p>Kalian luar biasa! Mari kita kenang momen-momen indah bersama...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 2: Pionir Day 1 -->
+    <div id="page2" class="page gradient-bg-2 min-h-screen p-8">
+        <div class="max-w-6xl mx-auto text-center text-white pt-20">
+            <h1 class="text-5xl md:text-6xl font-bold mb-12 drop-shadow-lg">
+                🌟 Pionir Day 1 🌟
+            </h1>
+            
+            <!-- Galeri Foto -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FDg8kgt.md.jpg" alt="Foto Kegiatan 1" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FDg8gmG.md.jpg" alt="Foto Kegiatan 2" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FDg8t29.md.jpg" alt="Foto Kegiatan 3" class="w-full h-64 object-cover">
+                </div>
+            </div>
+            
+            <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 text-lg md:text-xl">
+                <p>
+                    Itu buat foto hari pertama, hari dimana kita masih canggung satu sama lain (ngga si kecuali imam😅), dan itu awal kita perkenalan satu sama lain, dan unik unik yak ada yang suka pempek, ada yang gk suka pisang dan macem macem lagii, sayangnya fotbarnya cuma sekalii huhu, gk prepare lagi wkwk, tapi gapapa, day 1 bakal membekas terus 🎈
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 3: Pionir Day 2 -->
+    <div id="page3" class="page gradient-bg-3 min-h-screen p-8">
+        <div class="max-w-6xl mx-auto text-center text-white pt-20">
+            <h1 class="text-5xl md:text-6xl font-bold mb-12 drop-shadow-lg">
+                🚀 Pionir Day 2 🚀
+            </h1>
+            
+            <!-- Galeri Foto -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD42rMv.md.jpg" alt="Foto Kegiatan 1" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD42goJ.md.jpg" alt="Foto Kegiatan 2" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD42Sta.md.jpg" alt="Foto Kegiatan 3" class="w-full h-64 object-cover">
+                </div>
+            </div>
+            
+            <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 text-lg md:text-xl">
+                <p>
+                    dan ini buat hari ke 2, hari dimana aku dan temen temen yang lain mulai nyadar, keknya ini ospek anak tk deh wkwk, sehari hari dikasi tepuk tangan yang macem macem, apalagi setiap mau lanjut, berang berang jadi korbannya, tapii sumpahh ini seru bangett pionirr, ini siapa juga ngide tiba tiba joget maumere sore sore imam pelakunya nih kayaknya, tapii boleh ngga si pionir setahun hehe 🎉
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 4: Pionir Day 3 -->
+    <div id="page4" class="page gradient-bg-4 min-h-screen p-8">
+        <div class="max-w-6xl mx-auto text-center text-white pt-20">
+            <h1 class="text-5xl md:text-6xl font-bold mb-12 drop-shadow-lg">
+                ⭐ Pionir Soft Skill Day 1 ⭐
+            </h1>
+            
+            <!-- Galeri Foto -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8 justify-center">
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD4R5mJ.md.jpg" alt="Foto Kegiatan 1" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD4R0qN.md.jpg" alt="Foto Kegiatan 2" class="w-full h-64 object-cover">
+                </div>
+            </div>
+            
+            <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 text-lg md:text-xl">
+                <p>
+                    terus ini kita ketemu lagii setelah kepisah di pionir fakultas, dann boom, kita ketemu orang jepang cuyy wkwkwk, meskipun sedikit ngantuk ngantuk yak dalam menyimak materinya tapi okelah, masi diselingi berang berang dan drama sholat jumat yang sangat lama hihi 🇯🇵
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 5: Pionir Day 4 -->
+    <div id="page5" class="page gradient-bg-5 min-h-screen p-8">
+        <div class="max-w-6xl mx-auto text-center text-white pt-20">
+            <h1 class="text-5xl md:text-6xl font-bold mb-12 drop-shadow-lg">
+                🎯 Pionir Day 4 🎯
+            </h1>
+            
+            <!-- Galeri Foto -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD42rMv.md.jpg" alt="Foto Kegiatan 1" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD42goJ.md.jpg" alt="Foto Kegiatan 2" class="w-full h-64 object-cover">
+                </div>
+                <div class="rounded-xl shadow-xl overflow-hidden">
+                    <img src="https://iili.io/FD42Sta.md.jpg" alt="Foto Kegiatan 3" class="w-full h-64 object-cover">
+                </div>
+            </div>
+            
+            <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 text-lg md:text-xl">
+                <p class="mb-4">
+                    Hari keempat yang tak terlupakan! Kak Lou dan Kak Akmal membantu kami menyelesaikan tantangan dengan gemilang.
+                </p>
+                <p>
+                    Setiap masalah yang kami hadapi, kalian selalu punya solusi kreatif. Setiap keraguan yang kami rasakan, kalian selalu memberikan motivasi. Kalian bukan hanya fasilitator, tapi juga mentor terbaik! 🏆
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 6: Persiapan Action Plan -->
+    <div id="page6" class="page gradient-bg-6 min-h-screen p-8">
+        <div class="max-w-6xl mx-auto text-center text-gray-800 pt-20">
+            <h1 class="text-5xl md:text-6xl font-bold mb-12 drop-shadow-lg">
+                📋 Persiapan Action Plan 📋
+            </h1>
+            
+            <!-- Galeri Foto -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Foto Persiapan 1
+                </div>
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Foto Persiapan 2
+                </div>
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Foto Persiapan 3
+                </div>
+            </div>
+            
+            <div class="bg-white/40 backdrop-blur-sm rounded-2xl p-8 text-lg md:text-xl">
+                <p class="mb-4">
+                    Fase persiapan yang intens! Kak Lou dan Kak Akmal membantu kami merencanakan action plan dengan detail.
+                </p>
+                <p>
+                    Dari brainstorming ide hingga penyusunan timeline, kalian selalu memberikan masukan yang berharga. Bimbingan kalian membuat kami yakin bahwa action plan kami akan berhasil. Terima kasih sudah percaya pada kemampuan Pasukan Berang-Berang! 📝
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 7: Pelaksanaan Action Plan -->
+    <div id="page7" class="page gradient-bg-7 min-h-screen p-8">
+        <div class="max-w-6xl mx-auto text-center text-gray-800 pt-20">
+            <h1 class="text-5xl md:text-6xl font-bold mb-12 drop-shadow-lg">
+                🎬 Pelaksanaan Action Plan 🎬
+            </h1>
+            
+            <!-- Galeri Foto -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Foto Pelaksanaan 1
+                </div>
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Foto Pelaksanaan 2
+                </div>
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Foto Pelaksanaan 3
+                </div>
+            </div>
+            
+            <div class="bg-white/40 backdrop-blur-sm rounded-2xl p-8 text-lg md:text-xl">
+                <p class="mb-4">
+                    Momen pelaksanaan yang membanggakan! Kak Lou dan Kak Akmal mendampingi kami hingga action plan terlaksana dengan sukses.
+                </p>
+                <p>
+                    Dukungan moral dan bantuan teknis kalian sangat berarti. Ketika kami menghadapi kendala, kalian selalu siap membantu. Berkat bimbingan kalian, Pasukan Berang-Berang berhasil menyelesaikan misi dengan gemilang! 🎊
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 8: Penutup & Bonus -->
+    <div id="page8" class="page gradient-bg-8 min-h-screen p-8">
+        <div class="max-w-6xl mx-auto text-center text-gray-800 pt-20">
+            <h1 class="text-5xl md:text-6xl font-bold mb-12 drop-shadow-lg">
+                💝 Penutup & Bonus 💝
+            </h1>
+            
+            <!-- Gambar Kenangan -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Kenangan Spesial 1
+                </div>
+                <div class="photo-placeholder h-64 rounded-xl flex items-center justify-center text-white text-lg font-bold shadow-xl">
+                    📸 Kenangan Spesial 2
+                </div>
+            </div>
+            
+            <!-- Video Player -->
+            <div class="mb-8">
+                <div class="bg-gray-800 rounded-xl p-8 shadow-xl">
+                    <h3 class="text-2xl font-bold text-white mb-4">🎥 Video Kenangan Spesial</h3>
+                    <div class="bg-gray-700 h-64 rounded-lg flex items-center justify-center text-white text-lg">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">🎬</div>
+                            <p>Video Player Demo</p>
+                            <p class="text-sm text-gray-300 mt-2">(Ganti dengan video asli)</p>
+                            <button class="bg-red-500 hover:bg-red-600 text-white px-6 py-2 rounded-full mt-4 transition-all duration-300">
+                                ▶️ Play Video
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white/40 backdrop-blur-sm rounded-2xl p-8 text-lg md:text-xl mb-8">
+                <p class="mb-6 text-2xl font-bold">
+                    Terima kasih, Kak Lou dan Kak Akmal! 🙏
+                </p>
+                <p class="mb-4">
+                    Kalian bukan hanya co-fasilitator terbaik, tapi juga inspirasi bagi kami semua. Setiap momen bersama kalian adalah pelajaran berharga yang akan selalu kami ingat.
+                </p>
+                <p class="mb-4">
+                    Dari Pasukan Berang-Berang, kelompok Poerbatjaraka 13, kami mengucapkan terima kasih yang sebesar-besarnya. Semoga persahabatan ini terus berlanjut!
+                </p>
+                <p class="text-3xl font-bold text-pink-600">
+                    🦫 Pasukan Berang-Berang Forever! 🦫
+                </p>
+            </div>
+            
+            <div class="text-center">
+                <button onclick="goToPage(1)" class="bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white px-8 py-4 rounded-full text-xl font-bold shadow-lg transform hover:scale-105 transition-all duration-300">
+                    🔄 Lihat Lagi dari Awal
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentPage = 1;
+        const totalPages = 8;
+
+        function showPage(pageNum) {
+            // Hide all pages
+            for (let i = 1; i <= totalPages; i++) {
+                document.getElementById(`page${i}`).classList.remove('active');
+            }
+            
+            // Show current page
+            document.getElementById(`page${pageNum}`).classList.add('active');
+            
+            // Update page indicator
+            document.getElementById('pageIndicator').textContent = `${pageNum} / ${totalPages}`;
+            
+            // Update button states
+            document.getElementById('prevBtn').disabled = pageNum === 1;
+            document.getElementById('nextBtn').disabled = pageNum === totalPages;
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function nextPage() {
+            if (currentPage < totalPages) {
+                currentPage++;
+                showPage(currentPage);
+            }
+        }
+
+        function prevPage() {
+            if (currentPage > 1) {
+                currentPage--;
+                showPage(currentPage);
+            }
+        }
+
+        function goToPage(pageNum) {
+            currentPage = pageNum;
+            showPage(currentPage);
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                e.preventDefault();
+                nextPage();
+            } else if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                prevPage();
+            }
+        });
+
+        // Initialize
+        showPage(1);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96f979cb30fb9e34',t:'MTc1NTI2OTEyNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
